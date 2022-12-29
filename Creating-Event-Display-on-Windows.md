@@ -7,5 +7,5 @@
 * Create a directory to store all the scripts
 * Download all the necessary scripts from [github larpix scripts](https://github.com/FernandaPsihas/larpix-v2-testing-scripts) and [geometry](https://github.com/FernandaPsihas/larpix-geometry)
 * To create event display: `python ../larpix-v2-testing-scripts/event-display/to_evd_file.py -i <file location/file name> -o <output file name> -g ../larpix-geometry/larpixgeometry/layouts/layout-2.1.0.yaml` 
-* **Note: ** In order to create an event display, it is essential to ensure you are in the right directory
+* **Note:** In order to create an event display, it is essential to ensure you are in the right directory
 * To open event display: python ../larpix-v2-testing-scripts/event-display/quick_display.py -i <file name>
