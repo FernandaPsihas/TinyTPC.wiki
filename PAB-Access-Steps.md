@@ -18,3 +18,8 @@ and click "LArTPC"
 
 ### 4. Add yourself to the PAB mailing list 
 
+nd_pab_noble-rd@listserv.fnal.gov 
+
+Instructions here:
+https://listserv.fnal.gov/users.asp
+
