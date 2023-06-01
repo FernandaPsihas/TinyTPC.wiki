@@ -1,10 +1,6 @@
 
 ### 1. Check that you have all the right trainings. 
 
-GERT(General Employee Radiation Training) (FN000735 / CB)
-PAB Hazard Awareness Training (NDPAB001 / CB)
-
-
 [NDPAB001 / CB](https://www-esh.fnal.gov/pls/cert/schedule.show_course_details?this_course_code=NDPAB001&this_instr_type=CB&this_fermi_id=36062N)	PAB Hazard Awareness Training
 
 
